@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Impact Calculator</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <main class='calculator-bx'>
+        <h1>Eco-Impact Calculator</h1>
+        <p>Enter your typical usage below to estimate your yearly carbon footprint.</p>
+        <form id="footprint-form">
+            <div class="input-group">
+                <label for="electricity">Monthly Electricity Usage (kWh) <span class="required">*</span></label>
+                <input type="number" id="electricity" min="0" step="any" placeholder="Enter your monthly electricity usage" required/>
+            </div>
+            <div class="input-group">
+                <label for="gas">Monthly Gas Usage (kWh) <span class="required">*</span></label>
+                <input type="number" id="gas" min="0" step="any" placeholder="Enter your monthly gas usage" required/>
+            </div>
+            <div class="input-group">
+                <label for="water">Monthly Water Usage (liters) <span class="required">*</span></label>
+                <input type="number" id="water" min="0" step="any" placeholder="Enter your monthly water usage" required/>
+             </div>  
+             <div class="input-group">
+                <label for="transportation">Monthly Transportation Usage (km) <span class="required">*</span></label>
+                <input type="number" id="transportation" min="0" step="any" placeholder="Enter your monthly transportation usage" required/>
+             </div>
+             <div class="gp-num">
+             <p id="footprint_num">0</p>
+             </div>
+             <div class="gp-num text">
+                <p id="comment">Enter your results for a feedback</p>
+             </div>
+             <div class="input-group db">
+                <button type="submit" id="calculate">Calculate Your Carbon Footprint</button>
+            </div>
+        </form>
+        <div class="btn-box">
+            <a href="tracker.html" class="btn b">Calculate Your Carbon Footprint</a>
+            <a href="index.html" class="btn b">Back to Home</a>
+        </div>
+    </main>
+    <script src="tracker.js"></script>
+</body>
+</html>
