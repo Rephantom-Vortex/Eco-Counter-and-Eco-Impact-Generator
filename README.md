@@ -73,9 +73,3 @@ The result is displayed in **kg CO₂e per year** and assigned one of these cate
 └── README.md
 ```
 
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-
-3. Make your changes and test them in a browser.
-4. Commit and open a pull request.
