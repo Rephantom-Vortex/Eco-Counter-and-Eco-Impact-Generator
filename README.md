@@ -17,13 +17,12 @@ Eco-Counter and Eco-Impact Generator helps users build better environmental habi
 
 ## Features
 
-- Increase or decrease an eco-action counter
-- Reset the counter to zero
-- Set a positive action goal
+- Increase or decrease an eco-progress counter and reset the counter to 0
+- Set an eco-action goal
 - View progress toward the goal
-- Calculate an estimated yearly footprint from monthly usage
+- Calculate a hypothetical annual footprint from monthly usage
 - Receive a simple footprint category based on the result
-- Navigate between the home page, counter, and calculator
+- Navigate between the home page, counter, and calculator with buttons
 
 ## Screens
 
@@ -33,15 +32,13 @@ Eco-Counter and Eco-Impact Generator helps users build better environmental habi
 
 ## How the Estimate Works
 
-The calculator uses fixed emission factors and multiplies monthly usage by 12:
+The calculator uses consistent emission factors and multiplies monthly usage by 12:
 
 ```text
 Yearly footprint =
-  12 × (
-    electricity × 0.386 +
-    gas × 0.202 +
-    water × 0.00003 +
-    transportation × 0.17
+  12 ×
+ (
+    electricity × 0.386 + gas × 0.202 +water × 0.00003 + transportation × 0.17
   )
 ```
 
@@ -57,19 +54,19 @@ The result is displayed in **kg CO₂e per year** and assigned one of these cate
 | 13,000 kg or more | Time for a Green Makeover |
 
 > [!NOTE]
-> This is only educational estimateThe thresholds and emission factors are simplified and may not reflect your location or complete lifestyle.
+> This is only educational estimate. The emission factors are simplified, and not based on your location
 
 ## Project Structure
 
 ```text
 Eco-Counter & Eco-Impact Calculator
-├── index.html       # Landing page
-├── counter.html     # Eco-action counter interface
-├── counter.js       # Counter and goal behavior
-├── tracker.html     # Carbon footprint calculator interface
-├── tracker.js       # Calculation and footprint categories
-├── style.css        # Shared site styles
-├── mouse.png        # Custom cursor image
+├── index.html       
+├── counter.html     
+├── counter.js       
+├── tracker.html     
+├── tracker.js      
+├── style.css        
+├── mouse.png        
 └── README.md
 ```
 
