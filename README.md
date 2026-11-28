@@ -4,7 +4,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=323330)
 
-A simple, browser-based environmental toolkit for tracking eco-friendly actions and estimating an annual carbon footprint.
+A simple, browser based toolkit that helps users tracker their actions and estimate their carbon footprint
 
 **Live demo:** [Eco-Counter and Eco-Impact Generator](https://rephantom-vortex.github.io/Eco-Counter-and-Eco-Impact-Generator/)
 
@@ -12,7 +12,7 @@ A simple, browser-based environmental toolkit for tracking eco-friendly actions 
 
 Eco-Counter and Eco-Impact Generator helps users build better environmental habits in two ways:
 
-- Set an eco-action goal and count each completed action.
+- Set a goal and count each harmful and beneficial action done.
 - Enter monthly electricity, gas, water, and transportation usage to estimate yearly emissions.
 
 ## Features
