@@ -57,12 +57,12 @@ The result is displayed in **kg CO₂e per year** and assigned one of these cate
 | 13,000 kg or more | Time for a Green Makeover |
 
 > [!NOTE]
-> This is an educational estimate, not a certified carbon audit. The thresholds and emission factors are simplified and may not reflect your location or complete lifestyle.
+> This is only educational estimateThe thresholds and emission factors are simplified and may not reflect your location or complete lifestyle.
 
 ## Project Structure
 
 ```text
-.
+Eco-Counter & Eco-Impact Calculator
 ├── index.html       # Landing page
 ├── counter.html     # Eco-action counter interface
 ├── counter.js       # Counter and goal behavior
