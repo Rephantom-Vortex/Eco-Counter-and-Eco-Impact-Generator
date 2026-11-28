@@ -1,1 +1,41 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Counter & Impact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="cont">
+        <h1 class="enc-title">Track Both Your Progress and Impact, One Action at a Time.</h1>
+        <div class="card">
+        <div class="card-header">
+        <p class="card-title">Actions Taken:</p>
+        <p id="counter" aria-live="polite">0</p>
+        <p id="goal-status" class="goal-status"></p>
+        </div>
+        <div class="buttons">
+        <button class="btn a e" id="decrease"><i class="fa-solid fa-minus"></i></button>
+        <button class="btn a" id="reset">Reset</i></button>
+        <button class="btn a" id="increase"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <form>
+            <input id="goalInput" type="number" placeholder="Set Your Goal"/>
+            <button id="submitBtn" type="submit">Set Goal</button>
+        </form>
+        <div class="progress-gp">
+            <div class="progress-bg">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+        </div>
+        <div class="btn-box">
+            <a href="tracker.html" class="btn b">Calculate Your Carbon Footprint</a>
+            <a href="index.html" class="btn b">Back to Home</a>
+        </div>
+    </div>
+    <script src="counter.js"></script>
+</body>
+</html>
