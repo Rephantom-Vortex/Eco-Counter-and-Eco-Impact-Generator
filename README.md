@@ -6,7 +6,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=323330)
 
-A simple, browser based toolkit that helps users tracker their actions and estimate their carbon footprint
+A simple, browser based toolkit that helps users track their actions and estimate their carbon footprint
 
 **Live demo:** [Eco-Counter and Eco-Impact Generator](https://rephantom-vortex.github.io/Eco-Counter-and-Eco-Impact-Generator/)
 
