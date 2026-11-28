@@ -1,7 +1,6 @@
-# Eco-Counter and Eco-Impact Generator
-
 <img width="1577" height="837" alt="Screenshot 2026-11-27 09 05 52" src="https://github.com/user-attachments/assets/a112e209-2ac6-4da7-b8b5-70268853220a" />
 
+# Eco-Counter and Eco-Impact Generator
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
