@@ -59,31 +59,6 @@ The result is displayed in **kg CO₂e per year** and assigned one of these cate
 > [!NOTE]
 > This is an educational estimate, not a certified carbon audit. The thresholds and emission factors are simplified and may not reflect your location or complete lifestyle.
 
-## Run Locally
-
-No build tools or dependencies are required.
-
-### Open directly
-
-Clone the repository and open `index.html` in a browser:
-
-```bash
-git clone https://github.com/Rephantom-Vortex/Eco-Counter-and-Eco-Impact-Generator.git
-cd Eco-Counter-and-Eco-Impact-Generator
-```
-
-Then open `index.html`.
-
-### Use a local server
-
-Using a server is recommended for a consistent local development experience:
-
-```bash
-python3 -m http.server 8000
-```
-
-Visit [http://localhost:8000](http://localhost:8000).
-
 ## Project Structure
 
 ```text
@@ -97,13 +72,6 @@ Visit [http://localhost:8000](http://localhost:8000).
 ├── mouse.png        # Custom cursor image
 └── README.md
 ```
-
-## Contributing
-
-Contributions are welcome:
-
-1. Fork the repository.
-2. Create a feature branch:
 
    ```bash
    git checkout -b feature/your-feature
