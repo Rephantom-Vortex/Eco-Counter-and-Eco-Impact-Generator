@@ -8,7 +8,7 @@
 
 A simple, browser based toolkit that helps users track their actions and estimate their carbon footprint
 
-**Live demo:** [Eco-Counter and Eco-Impact Generator](https://rephantom-vortex.github.io/Eco-Counter-and-Eco-Impact-Generator/)
+**Live demo:** https://eco-step.boomurl.me/
 
 ## Overview
 
